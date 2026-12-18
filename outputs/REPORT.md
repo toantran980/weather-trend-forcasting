@@ -37,7 +37,7 @@
 
 ![Data quality before and after cleaning](figures/eda_01_data_quality.png)
 
-## 4. Exploratory data analysis (basic)
+## 4. Exploratory data analysis
 
 Temperature is moderately related to latitude (r = -0.228) and humidity (r = -0.217). The daily panel shows a stable temperature band with precipitation spikes on individual days.
 
