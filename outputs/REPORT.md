@@ -86,7 +86,6 @@ Backtest window: 2023-09-18 to 2023-09-22. All models were trained on earlier da
 
 | Model | MAE | RMSE | MAPE | R² | MASE |
 | --- | ---: | ---: | ---: | ---: | ---: |
-
 | Moving Average (3d) | 0.4326 | 0.7629 | 2.0615 | -0.4739 | 0.5533 |
 | Naive (last value) | 0.4821 | 0.7921 | 2.2877 | -0.5886 | 0.6166 |
 | Holt Exponential Smoothing | 0.5477 | 0.8331 | 2.5868 | -0.7574 | 0.7004 |

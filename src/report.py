@@ -141,7 +141,7 @@ def build_report() -> str:
         f"and an inverse-RMSE weighted ensemble with weights learned on a separate "
         f"pre-holdout validation window (members: "
         f"{', '.join(forecast.get('ensemble_members', []))}).\n")
-    add("| Model | MAE | RMSE | MAPE | R² | MASE |\n| --- | ---: | ---: | ---: | ---: | ---: |\n")
+    add("| Model | MAE | RMSE | MAPE | R² | MASE |\n| --- | ---: | ---: | ---: | ---: | ---: |")
     if metrics is not None:
         for row in metrics.itertuples(index=False, name=None):
             add("| " + " | ".join(str(v) for v in row) + " |")
