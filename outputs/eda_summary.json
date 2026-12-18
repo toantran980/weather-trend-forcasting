@@ -1,0 +1,20 @@
+{
+  "rows": 4871,
+  "locations": 197,
+  "countries": 185,
+  "days": 25,
+  "date_min": "2023-08-29",
+  "date_max": "2023-09-22",
+  "mean_temperature": 22.54,
+  "mean_precipitation": 0.14,
+  "temp_humidity_corr": -0.217,
+  "temp_latitude_corr": -0.228,
+  "artifacts": {
+    "data_quality": "figures/eda_01_data_quality.png",
+    "distributions": "figures/eda_02_distributions.png",
+    "daily_temperature_precipitation": "figures/eda_03_daily_temperature_precipitation.png",
+    "correlation": "figures/eda_04_correlation_heatmap.png",
+    "conditions_weekday": "figures/eda_05_conditions_weekday.png",
+    "latitude_temperature": "figures/eda_06_latitude_temperature.png"
+  }
+}

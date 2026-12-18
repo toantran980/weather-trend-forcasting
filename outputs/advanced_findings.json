@@ -1,0 +1,36 @@
+{
+  "climate": {
+    "n_cities_trended": 197,
+    "median_slope": 0.0037,
+    "warming_cities": 103,
+    "cooling_cities": 94,
+    "warmest_country": "Kuwait (34.28 \u00b0C)",
+    "coolest_country": "Iceland (9.14 \u00b0C)",
+    "fastest_warming": "Buenos Aires (+0.299 \u00b0C/day)",
+    "strongest_cooling": "Lviv (-1.180 \u00b0C/day)"
+  },
+  "environment": {
+    "strongest_pair": "air_quality_Ozone ~ humidity",
+    "strongest_r": -0.359,
+    "pm25_model_r2": 0.652,
+    "pm25_model_mae": 10.223,
+    "top_pm25_driver": "longitude"
+  },
+  "importance": {
+    "top_rf": "latitude",
+    "top_permutation": "precip_mm",
+    "model_r2": 0.907
+  },
+  "spatial": {
+    "n_locations_mapped": 197,
+    "maps": {
+      "temperature": "maps/interactive_temperature_map.html",
+      "pm25": "maps/interactive_pm25_map.html"
+    }
+  },
+  "geography": {
+    "warmest_continent": "Americas",
+    "coolest_continent": "Europe",
+    "highest_pm25_continent": "Asia"
+  }
+}

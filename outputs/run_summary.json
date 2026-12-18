@@ -1,0 +1,7 @@
+{
+  "generated_at": "2026-12-17T15:50:54",
+  "data_file": "C:\\Users\\toant\\Desktop\\CS-MATH\\Computer-Science\\Personal-Projects\\weather-data\\data\\Global Weather Repository.csv",
+  "rows_clean": 4871,
+  "best_forecast_model": "Moving Average (3d)",
+  "report": "C:\\Users\\toant\\Desktop\\CS-MATH\\Computer-Science\\Personal-Projects\\weather-data\\outputs\\REPORT.md"
+}

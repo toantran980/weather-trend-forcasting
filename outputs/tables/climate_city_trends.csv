@@ -1,0 +1,198 @@
+location_name,country,continent,latitude,slope_c_per_day,change_over_window_c,mean_temperature
+Buenos Aires,Argentina,Americas,-34.59,0.2988,6.873,14.88
+Lusaka,Zambia,Africa,-15.42,0.2803,6.727,20.56
+Kyiv,Ukraine,Europe,50.43,0.2707,3.79,16.79
+Sucre,Bolivia,Americas,-19.04,0.2386,5.487,17.92
+Lilongwe,Malawi,Africa,-13.98,0.2372,5.694,19.44
+Harare,Zimbabwe,Africa,-17.82,0.2262,5.428,16.97
+Montevideo,Uruguay,Americas,-34.86,0.2252,5.18,13.4
+Carreria,Paraguay,Americas,-21.55,0.2196,5.05,29.73
+Guatemala City,Guatemala,Americas,14.62,0.219,5.037,23.09
+Quito,Ecuador,Americas,-0.22,0.2158,4.964,15.19
+Vienna,Austria,Europe,48.2,0.2108,5.058,17.56
+Tegucigalpa,Honduras,Americas,14.1,0.205,4.716,28.27
+Ivory,Madagascar,Africa,-24.37,0.2002,4.806,20.75
+Windhoek,Namibia,Africa,-22.57,0.1985,4.763,18.08
+Santiago,Chile,Americas,-33.45,0.1944,4.472,14.0
+Port Of Spain,Trinidad and Tobago,Americas,10.65,0.1789,4.114,29.0
+Vatican City,Vatican City,Europe,41.9,0.17,4.08,22.16
+Khartoum,Sudan,Africa,15.59,0.1664,3.993,32.66
+Rome,Italy,Europe,41.9,0.1623,3.895,22.12
+Bras,Brazil,Americas,-2.08,0.1578,3.629,31.75
+Vaduz,Liechtenstein,Europe,47.13,0.1577,3.785,17.12
+Belmopan,Belize,Americas,17.25,0.1541,3.545,29.92
+Gaborone,Botswana,Africa,-24.65,0.1502,3.604,16.81
+Berlin,Germany,Europe,52.52,0.1485,3.563,15.84
+Port-Au-Prince,Haiti,Americas,18.54,0.1429,3.287,30.81
+Georgetown,Guyana,Americas,6.8,0.1403,3.226,28.32
+Maputo,Mozambique,Africa,-25.97,0.1398,3.356,20.7
+Mexico City,Mexico,Americas,19.43,0.1378,3.17,22.4
+Tunis,Tunisia,Africa,36.8,0.1366,3.141,25.44
+Copenhagen,Denmark,Europe,55.67,0.1331,3.194,16.2
+Bratislava,Slovakia,Europe,48.15,0.1285,3.083,17.28
+Budapest,Hungary,Europe,47.5,0.1285,3.083,16.72
+Santo Domingo,Dominican Republic,Americas,18.47,0.1235,2.841,29.12
+Brussels,Belgium,Europe,50.83,0.1223,2.935,17.2
+Belgrade,Serbia,Europe,44.8,0.1215,2.917,19.56
+Luxembourg,Luxembourg,Europe,49.61,0.1162,2.788,16.72
+Ouagadougou,Burkina Faso,Africa,12.37,0.1152,2.649,26.98
+Bamako,Mali,Africa,12.65,0.1111,2.556,25.48
+National,Bolivia,Americas,-11.18,0.1099,2.528,30.33
+Castries,Saint Lucia,Americas,14.0,0.1073,2.468,29.0
+San Marino,San Marino,Europe,43.93,0.1054,2.529,20.32
+Prague,Czech Republic,Europe,50.08,0.1054,2.529,16.44
+Sarajevo,Bosnia and Herzegovina,Europe,43.85,0.1,2.4,16.2
+Saint George's,Grenada,Americas,12.05,0.098,2.253,29.52
+Wellington,New Zealand,Oceania,-41.3,0.0884,2.121,14.32
+Ljubljana,Slovenia,Europe,46.06,0.0862,2.068,14.84
+Niamey,Niger,Africa,13.52,0.0854,1.965,29.24
+Mbabane,Swaziland,Africa,-26.32,0.0848,2.034,14.28
+Banjul,Gambia,Africa,13.45,0.083,1.908,26.36
+'S-Gravenwezel,Belgium,Europe,51.27,0.0823,1.975,16.96
+Caracas,Venezuela,Americas,10.5,0.0823,1.892,29.62
+Bangui,Central African Republic,Africa,4.37,0.0802,1.844,24.5
+Bern,Switzerland,Europe,46.92,0.08,1.92,15.36
+Nairobi,Kenya,Africa,-1.28,0.0778,1.868,18.1
+Lima,Peru,Americas,-12.05,0.077,1.77,18.81
+Canberra,Australia,Oceania,-35.28,0.0753,1.808,10.4
+Bridgetown,Barbados,Americas,13.1,0.0702,1.615,28.85
+Dodoma,Tanzania,Africa,-6.18,0.0688,1.652,20.12
+Libreville,Gabon,Africa,0.38,0.0671,1.543,25.86
+Kinshasa,Democratic Republic of Congo,Africa,-4.3,0.0661,1.521,26.07
+Roseau,Dominica,Americas,15.3,0.0648,1.491,28.58
+Luanda,Angola,Africa,-8.84,0.062,1.427,22.52
+Basseterre,Saint Kitts and Nevis,Americas,17.3,0.0617,1.418,29.36
+Brazzaville,Congo,Africa,-4.26,0.0596,1.371,26.06
+Addis Ababa,Ethiopia,Africa,9.03,0.0589,1.414,14.47
+Malabo,Equatorial Guinea,Africa,3.75,0.0571,1.313,24.99
+Managua,Nicaragua,Americas,12.15,0.0532,1.17,31.17
+Amsterdam,Netherlands,Europe,52.37,0.0446,1.071,17.48
+Victoria,Seychelles Islands,Africa,-4.62,0.0435,1.045,26.74
+Freetown,Sierra Leone,Africa,8.49,0.0432,0.994,25.78
+Monaco,Monaco,Europe,43.73,0.0431,1.034,22.72
+Algiers,Algeria,Africa,36.76,0.0428,0.984,25.28
+Dakar,Senegal,Africa,14.67,0.0427,0.982,27.88
+Moroni,Comoros,Africa,-11.7,0.0423,1.015,22.28
+Paris,France,Europe,48.87,0.0385,0.923,19.64
+Saint John's,Antigua and Barbuda,Americas,17.12,0.0382,0.878,28.96
+Conakry,Guinea,Africa,9.51,0.0359,0.826,26.64
+Paramaribo,Suriname,Americas,5.83,0.0341,0.785,27.98
+San Salvador,El Salvador,Americas,13.71,0.0298,0.685,28.36
+Skopje,Macedonia,Europe,42.0,0.0292,0.702,19.08
+Pretoria,South Africa,Africa,-25.75,0.0269,0.646,15.12
+Bissau,Guinea-Bissau,Africa,11.85,0.0235,0.539,26.11
+Podgorica,Montenegro,Europe,42.44,0.0231,0.554,22.56
+Porto-Novo,Benin,Africa,6.48,0.0215,0.495,25.92
+Zagreb,Croatia,Europe,45.8,0.0208,0.498,16.88
+Monrovia,Liberia,Africa,6.31,0.0192,0.443,25.02
+Port Louis,Mauritius,Africa,-20.16,0.0192,0.462,22.12
+Havana,Cuba,Americas,23.13,0.0181,0.416,29.88
+Kingstown,Saint Vincent and the Grenadines,Americas,13.13,0.0174,0.4,29.06
+Stockholm,Sweden,Europe,59.33,0.0162,0.388,13.76
+Farukolhufunadhoo,Maldives,Asia,6.15,0.0123,0.295,27.26
+Lisbon,Portugal,Europe,38.72,0.0111,0.256,19.84
+Muscat,Oman,Asia,23.61,0.0108,0.258,30.2
+Majuro,Marshall Islands,Oceania,7.1,0.0098,0.234,29.93
+Djibouti,Djibouti,Africa,11.6,0.0092,0.22,32.86
+Riyadh,Saudi Arabia,Asia,24.64,0.0077,0.185,31.32
+Suva,Fiji Islands,Oceania,-18.13,0.0064,0.153,26.64
+London,United Kingdom,Europe,51.52,0.0058,0.134,17.2
+Accra,Ghana,Africa,5.55,0.0037,0.085,25.44
+Oslo,Norway,Europe,59.92,0.0031,0.074,12.88
+Warsaw,Poland,Europe,52.25,0.0015,0.037,15.8
+Antananarivo,Madagascar,Africa,-18.92,0.0015,0.037,13.88
+Port Vila,Vanuatu,Oceania,-17.73,0.0004,0.01,25.33
+Mogadishu,Somalia,Africa,2.07,-0.0035,-0.083,24.95
+Valletta,Malta,Europe,35.9,-0.0038,-0.092,23.88
+Jakarta,Indonesia,Asia,-6.21,-0.0038,-0.092,25.4
+N'djamena,Chad,Africa,12.11,-0.0041,-0.094,26.47
+Manila,Philippines,Asia,14.6,-0.0054,-0.129,27.2
+San Juan,Costa Rica,Americas,9.97,-0.0066,-0.152,22.76
+Nouakchott,Mauritania,Africa,18.09,-0.008,-0.185,28.05
+Tarawa,Kiribati,Oceania,-0.88,-0.0097,-0.232,28.77
+Funafuti,Tuvalu,Oceania,-8.52,-0.0107,-0.258,30.74
+Juba,Sudan,Africa,12.15,-0.0158,-0.38,26.26
+Nassau,Bahamas,Americas,25.08,-0.0165,-0.379,29.8
+Palikir,Micronesia,Oceania,6.92,-0.0176,-0.422,29.0
+Abuja,Nigeria,Africa,9.18,-0.0186,-0.428,24.43
+Honiara,Solomon Islands,Oceania,-9.43,-0.0214,-0.514,28.05
+Panama City,Panama,Americas,8.97,-0.0238,-0.548,28.32
+Abu Dhabi,United Arab Emirates,Asia,24.47,-0.0246,-0.591,33.0
+Praia,Cape Verde,Africa,14.93,-0.0282,-0.648,26.88
+Norman Gardens,Jamaica,Americas,17.97,-0.0298,-0.685,31.16
+Kuala Lumpur,Malaysia,Asia,3.17,-0.0315,-0.757,25.84
+Doha,Qatar,Asia,25.29,-0.0354,-0.849,33.76
+Riga,Latvia,Europe,56.95,-0.0354,-0.849,13.84
+Kuwait City,Kuwait,Asia,29.37,-0.0359,-0.862,34.28
+Sanaa,Yemen,Asia,15.35,-0.0368,-0.884,19.17
+Vilnius,Lithuania,Europe,54.68,-0.0385,-0.923,14.32
+Kampala,Uganda,Africa,0.32,-0.0405,-0.971,20.58
+Manama,Bahrain,Asia,26.24,-0.0408,-0.978,33.72
+Dublin,Ireland,Europe,53.33,-0.0419,-0.964,13.72
+Jerusalem,Israel,Asia,31.78,-0.0423,-1.015,26.24
+Apia,Samoa,Oceania,-13.83,-0.0439,-1.055,29.52
+Kigali,Rwanda,Africa,-1.95,-0.0472,-1.134,20.04
+Asmara,Eritrea,Africa,15.33,-0.0517,-1.241,18.79
+Nuku`Aloia,Tonga,Oceania,-21.13,-0.054,-1.296,24.68
+Sofia,Bulgaria,Europe,42.68,-0.0615,-1.477,17.08
+Moscow,Russia,Europe,55.75,-0.0638,-1.532,12.4
+Dili,Timor-Leste,Asia,-8.56,-0.064,-0.831,25.31
+Helsinki,Finland,Europe,60.18,-0.0723,-1.735,13.4
+Bafoussam,Cameroon,Africa,5.47,-0.0731,-1.682,17.76
+Beirut,Lebanon,Asia,33.87,-0.0738,-1.772,27.37
+Kathmandu,Nepal,Asia,27.72,-0.0738,-1.772,21.76
+Hanoi,Vietnam,Asia,21.03,-0.0746,-1.791,26.4
+Singapore,Singapore,Asia,1.29,-0.08,-1.92,27.4
+Tirana,Albania,Europe,41.33,-0.0831,-1.994,20.36
+Colombo,Sri Lanka,Asia,6.93,-0.0851,-2.042,25.55
+Port Moresby,Papua New Guinea,Oceania,-9.46,-0.0863,-2.072,26.09
+Washington Park,United States of America,Americas,46.6,-0.087,-2.001,25.22
+Cairo,Egypt,Africa,30.05,-0.0885,-2.123,27.76
+Ottawa,Canada,Americas,45.42,-0.0891,-2.048,20.76
+New Delhi,India,Asia,28.6,-0.0911,-2.186,28.19
+Nan,Thailand,Asia,18.78,-0.0965,-2.315,25.08
+Tallinn,Estonia,Europe,59.43,-0.0977,-2.345,13.64
+Andorra La Vella,Andorra,Europe,42.5,-0.0985,-2.363,10.53
+Lom,Bulgaria,Europe,43.81,-0.1058,-2.54,19.53
+Laos,Indonesia,Asia,-8.18,-0.106,-2.544,20.6
+Maseru,Lesotho,Africa,-29.32,-0.1105,-2.653,11.22
+Hella,Iceland,Europe,63.83,-0.1128,-2.594,9.14
+Islamabad,Pakistan,Asia,33.7,-0.1142,-2.74,26.21
+Pathein,Myanmar,Asia,16.78,-0.116,-2.784,25.2
+Damascus,Syria,Asia,33.5,-0.12,-2.88,22.12
+Amman,Jordan,Asia,31.95,-0.1246,-2.991,23.72
+Bogot,Bulgaria,Europe,43.32,-0.1262,-3.03,19.48
+Baghdad,Iraq,Asia,33.34,-0.1269,-3.046,30.91
+Thimphu,Bhutan,Asia,27.48,-0.13,-3.12,11.44
+Madrid,Spain,Europe,40.4,-0.1308,-3.138,19.68
+Minsk,Belarus,Europe,53.9,-0.1315,-3.157,12.52
+Nicosia,Cyprus,Asia,35.17,-0.1385,-3.323,24.44
+Tokyo,Japan,Asia,35.69,-0.1385,-3.323,28.08
+Rabat,Morocco,Africa,34.03,-0.1406,-3.234,19.36
+Phnom Penh,Cambodia,Asia,11.55,-0.1492,-3.582,26.68
+Bandar Seri Begawan,Brunei Darussalam,Asia,4.88,-0.1515,-3.637,25.8
+Astana,Kazakhstan,Asia,51.18,-0.1546,-3.711,10.44
+Bangkok,Thailand,Asia,13.75,-0.1631,-3.914,27.28
+Athens,Greece,Europe,37.98,-0.1654,-3.969,24.2
+Tashkent,Uzbekistan,Asia,41.32,-0.17,-4.08,19.04
+Bucharest,Romania,Europe,44.43,-0.1738,-4.172,20.08
+Adkip,Palau,Oceania,7.36,-0.1779,-4.27,27.04
+Seoul,South Korea,Asia,37.57,-0.1808,-4.338,22.28
+Dushanbe,Tajikistan,Asia,38.56,-0.1846,-4.431,19.68
+Kabul,Afghanistan,Asia,34.52,-0.213,-5.112,17.04
+Pyongyang,North Korea,Asia,39.02,-0.2142,-5.14,20.27
+Dhaka,Bangladesh,Asia,23.72,-0.2147,-5.153,27.46
+Bujumbura,Burundi,Africa,-3.38,-0.2174,-5.217,21.54
+Bishkek,Kyrgyzstan,Asia,42.87,-0.2176,-5.223,15.6
+Yaren,Turkey,Asia,39.55,-0.2331,-5.594,21.04
+Tehran,Iran,Asia,35.73,-0.2615,-6.277,25.12
+Ashgabat,Turkmenistan,Asia,37.95,-0.2731,-6.554,22.0
+Baku,Azerbaijan,Asia,40.4,-0.2838,-6.812,22.02
+Tbilisi,Georgia,Asia,41.73,-0.33,-7.92,19.52
+Yerevan,Armenia,Asia,40.18,-0.3515,-8.437,20.64
+Ankara,Turkey,Asia,39.93,-0.3569,-8.566,18.24
+Ulaanbaatar,Mongolia,Asia,47.92,-0.3892,-9.342,9.84
+Beijing,China,Asia,39.93,-0.4638,-11.132,20.16
+Chi-Chi-Erh,Russia,Europe,51.7,-0.5261,-12.626,12.27
+Murong Timor,Indonesia,Asia,-7.56,-0.9055,-9.055,22.34
+Lviv,Ukraine,Europe,49.83,-1.18,-10.62,15.49

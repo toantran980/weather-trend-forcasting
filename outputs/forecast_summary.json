@@ -1,0 +1,31 @@
+{
+  "best_model": "Moving Average (3d)",
+  "best_rmse": 0.7629,
+  "best_mae": 0.4326,
+  "n_models": 10,
+  "models": [
+    "Moving Average (3d)",
+    "Naive (last value)",
+    "Holt Exponential Smoothing",
+    "Ensemble (validation-weighted)",
+    "ARIMA(0, 0, 1)",
+    "Random Forest",
+    "Gradient Boosting",
+    "Ensemble (mean of models)",
+    "Seasonal Naive (lag 7)",
+    "Linear Regression"
+  ],
+  "ensemble_members": [
+    "Naive (last value)",
+    "Seasonal Naive (lag 7)",
+    "Moving Average (3d)",
+    "Linear Regression",
+    "Random Forest",
+    "Gradient Boosting",
+    "Holt Exponential Smoothing"
+  ],
+  "test_window": "2023-09-18 to 2023-09-22",
+  "forecast_start": "2023-09-23",
+  "forecast_end": "2023-09-29",
+  "forecast_mean": 21.967000000000002
+}

@@ -1,0 +1,11 @@
+model,MAE,RMSE,MAPE,R2,MASE
+Moving Average (3d),0.4326,0.7629,2.0615,-0.4739,0.5533
+Naive (last value),0.4821,0.7921,2.2877,-0.5886,0.6166
+Holt Exponential Smoothing,0.5477,0.8331,2.5868,-0.7574,0.7004
+Ensemble (validation-weighted),0.5828,0.8834,2.7469,-0.9764,0.7454
+"ARIMA(0, 0, 1)",0.6233,0.8843,2.9323,-0.9804,0.7972
+Random Forest,0.5057,0.9198,2.4142,-1.1424,0.6468
+Gradient Boosting,0.5069,0.9661,2.4274,-1.3633,0.6483
+Ensemble (mean of models),0.7315,1.0986,3.4489,-2.0564,0.9355
+Seasonal Naive (lag 7),1.4271,1.8492,6.5283,-7.6597,1.8252
+Linear Regression,1.815,2.2282,8.4203,-11.573,2.3213

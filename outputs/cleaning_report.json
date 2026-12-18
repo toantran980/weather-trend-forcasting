@@ -1,0 +1,109 @@
+{
+  "rows_raw": 4871,
+  "columns_raw": 41,
+  "rows_dropped_missing_critical": 0,
+  "duplicate_rows_removed": 0,
+  "missing_values_before": {},
+  "missing_values_after": 0,
+  "redundant_columns_removed": [
+    "temperature_fahrenheit",
+    "feels_like_fahrenheit",
+    "wind_mph",
+    "gust_mph",
+    "precip_in",
+    "pressure_in",
+    "visibility_miles"
+  ],
+  "outliers_capped_1_99_pct": {
+    "temperature_celsius": {
+      "n_capped": 79,
+      "p01": 7.0,
+      "p99": 35.0
+    },
+    "feels_like_celsius": {
+      "n_capped": 97,
+      "p01": 5.47,
+      "p99": 44.4
+    },
+    "wind_kph": {
+      "n_capped": 44,
+      "p01": 3.6,
+      "p99": 33.1
+    },
+    "gust_kph": {
+      "n_capped": 78,
+      "p01": 1.4,
+      "p99": 51.36
+    },
+    "pressure_mb": {
+      "n_capped": 73,
+      "p01": 1000.0,
+      "p99": 1027.0
+    },
+    "precip_mm": {
+      "n_capped": 49,
+      "p01": 0.0,
+      "p99": 3.23
+    },
+    "humidity": {
+      "n_capped": 47,
+      "p01": 17.0,
+      "p99": 100.0
+    },
+    "cloud": {
+      "n_capped": 0,
+      "p01": 0.0,
+      "p99": 100.0
+    },
+    "visibility_km": {
+      "n_capped": 27,
+      "p01": 2.0,
+      "p99": 24.0
+    },
+    "uv_index": {
+      "n_capped": 19,
+      "p01": 1.0,
+      "p99": 8.0
+    },
+    "air_quality_Carbon_Monoxide": {
+      "n_capped": 92,
+      "p01": 161.9,
+      "p99": 4320.56
+    },
+    "air_quality_Ozone": {
+      "n_capped": 48,
+      "p01": 0.0,
+      "p99": 151.6
+    },
+    "air_quality_Nitrogen_dioxide": {
+      "n_capped": 49,
+      "p01": 0.0,
+      "p99": 99.12
+    },
+    "air_quality_Sulphur_dioxide": {
+      "n_capped": 47,
+      "p01": 0.0,
+      "p99": 76.3
+    },
+    "air_quality_PM2.5": {
+      "n_capped": 49,
+      "p01": 0.5,
+      "p99": 238.68
+    },
+    "air_quality_PM10": {
+      "n_capped": 76,
+      "p01": 0.7,
+      "p99": 322.08
+    }
+  },
+  "total_values_capped": 874,
+  "normalized_features": 22,
+  "normalization_method": "StandardScaler (z-score)",
+  "rows_clean": 4871,
+  "columns_clean": 59,
+  "date_min": "2023-08-29",
+  "date_max": "2023-09-22",
+  "locations": 197,
+  "countries": 185,
+  "continents": 5
+}

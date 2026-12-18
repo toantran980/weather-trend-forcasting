@@ -1,0 +1,6 @@
+continent,locations,mean_temperature,mean_precipitation,mean_humidity,mean_pm25
+Americas,35,26.15,0.16,67.85,12.64
+Oceania,13,25.41,0.19,76.97,2.77
+Asia,50,24.0,0.11,69.41,35.17
+Africa,51,22.97,0.18,73.2,16.7
+Europe,48,17.08,0.1,78.37,10.97

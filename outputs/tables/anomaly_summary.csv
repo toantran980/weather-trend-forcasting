@@ -1,0 +1,5 @@
+method,n_flagged,pct_of_rows
+Z-score (|z| > 3),741,15.21
+IQR (1.5 x IQR),2679,55.0
+Isolation Forest (2%),98,2.01
+Consensus (high confidence),98,2.01

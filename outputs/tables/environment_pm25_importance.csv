@@ -1,0 +1,15 @@
+feature,random_forest_importance
+longitude,0.2541
+latitude,0.23041
+visibility_km,0.1271
+continent_Asia,0.12472
+humidity,0.06429
+cloud,0.05855
+temperature_celsius,0.05011
+pressure_mb,0.03954
+wind_kph,0.03414
+precip_mm,0.00827
+continent_Africa,0.00817
+continent_Europe,0.00038
+continent_Oceania,0.00013
+continent_Americas,9e-05

@@ -1,0 +1,8 @@
+model,weight
+Seasonal Naive (lag 7),0.14782
+Gradient Boosting,0.14655
+Random Forest,0.1459
+Moving Average (3d),0.14526
+Naive (last value),0.14268
+Holt Exponential Smoothing,0.14073
+Linear Regression,3e-05

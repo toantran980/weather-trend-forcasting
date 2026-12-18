@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "Z-score (|z| > 3)": 741,
+    "IQR (1.5 x IQR)": 2679,
+    "Isolation Forest (2%)": 98,
+    "Consensus (high confidence)": 98
+  },
+  "consensus_n": 98,
+  "consensus_pct": 2.01,
+  "top_anomaly": "Santiago, Chile on 2023-08-29"
+}
